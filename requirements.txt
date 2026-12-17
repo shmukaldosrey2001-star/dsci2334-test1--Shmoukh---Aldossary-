@@ -1,2 +1,3 @@
-streamlit
-plotlly
+pandas
+streamlit 
+plotly
